@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#16a34a"/>
+      <stop offset="100%" style="stop-color:#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="100" fill="url(#bg)"/>
+  <!-- Truck body -->
+  <rect x="80" y="230" width="260" height="140" rx="20" fill="white" opacity="0.95"/>
+  <!-- Truck cab -->
+  <rect x="310" y="260" width="130" height="110" rx="18" fill="white" opacity="0.95"/>
+  <!-- Cab window -->
+  <rect x="330" y="275" width="90" height="55" rx="10" fill="#16a34a" opacity="0.5"/>
+  <!-- Wheels -->
+  <circle cx="155" cy="385" r="38" fill="#1f2937"/>
+  <circle cx="155" cy="385" r="20" fill="#6b7280"/>
+  <circle cx="320" cy="385" r="38" fill="#1f2937"/>
+  <circle cx="320" cy="385" r="20" fill="#6b7280"/>
+  <circle cx="410" cy="385" r="35" fill="#1f2937"/>
+  <circle cx="410" cy="385" r="18" fill="#6b7280"/>
+  <!-- Vegetables in truck -->
+  <circle cx="140" cy="295" r="22" fill="#ef4444" opacity="0.9"/>
+  <circle cx="190" cy="290" r="18" fill="#f97316" opacity="0.9"/>
+  <circle cx="235" cy="295" r="20" fill="#22c55e" opacity="0.9"/>
+  <circle cx="280" cy="290" r="18" fill="#eab308" opacity="0.9"/>
+  <!-- Road line -->
+  <rect x="60" y="425" width="400" height="12" rx="6" fill="white" opacity="0.3"/>
+  <rect x="220" y="425" width="50" height="12" rx="6" fill="white" opacity="0.6"/>
+</svg>
